@@ -4,7 +4,7 @@ Projet réalisé par **Kévin MADIVANANE** et **Ahmed KHIARI** – Novembre 2026
 
 ---
 
-## 📖 À propos
+## 📖   Description
 
 **Pendu Arena** est une version compétitive du jeu du pendu, jouable dans le terminal en Python.
 
