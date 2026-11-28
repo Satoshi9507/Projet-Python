@@ -36,10 +36,6 @@ Le pendu est un jeu très connu, simple et divertissant… mais on y joue une fo
 python main.py
 ```
 
-1. Choisissez **Play**, puis la langue (anglais ou français).
-2. Entrez votre nom de joueur.
-3. Devinez le mot : tapez une **lettre** ou le **mot entier**.
-4. Enchaînez les niveaux pour faire grimper votre score !
 
 ## 👥 Auteurs
 
